@@ -4,7 +4,7 @@
 })();
 ```
 
-resources.js 文件里就是一个自调用函数
+engine.js和resources.js文件里都是自调用函数
 
 [Self-Invoking Functions](https://www.w3schools.com/js/js_function_definition.asp)
 
